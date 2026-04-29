@@ -1,0 +1,10 @@
+// Region -->Type Static Content --> HTML Code 
+<div id="apexScreenRecorder">
+  <button type="button" id="startBtn" class="t-Button t-Button--primary" onclick="startRec()">▶ Start Recording</button>
+  <button type="button" id="stopBtn" class="t-Button t-Button--danger" onclick="stopRec()" disabled>■ Stop</button>
+  <span id="recStatus" style="margin-left:12px;font-size:13px;color:gray;">Idle</span>
+  <br><br>
+  <video id="previewVideo" controls style="width:100%;display:none;border-radius:8px;"></video>
+  <br>
+  <button type="button" id="downloadBtn" class="t-Button" onclick="downloadRec()" style="display:none;margin-top:8px;">⬇ Download Recording</button>
+</div>
