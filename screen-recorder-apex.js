@@ -1,5 +1,3 @@
-// Page: Function and Global Variable Declaration
-
 var mediaRecorder, recChunks = [], recStream, recBlobUrl;
 
 function startRec() {
